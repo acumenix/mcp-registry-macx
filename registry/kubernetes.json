@@ -1,0 +1,17 @@
+{
+  "id": "kubernetes",
+  "name": "Kubernetes MCP Server",
+  "description": "Manage Kubernetes clusters, pods, deployments, services, and namespaces. Apply manifests, check pod logs, and monitor cluster health.",
+  "author": "community",
+  "repo": "https://github.com/Flux159/mcp-server-kubernetes",
+  "npm": "mcp-server-kubernetes",
+  "install": "npx -y mcp-server-kubernetes",
+  "protocol_version": "2024-11-05",
+  "tools": ["list_pods", "list_deployments", "list_services", "list_namespaces", "get_pod_logs", "describe_pod", "apply_manifest", "delete_resource", "scale_deployment", "get_cluster_info"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["kubernetes", "k8s", "devops", "containers", "cloud"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

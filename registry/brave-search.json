@@ -1,7 +1,7 @@
 {
   "id": "brave-search",
   "name": "Brave Search MCP Server",
-  "description": "Web and local search using the Brave Search API",
+  "description": "Web and local search using the Brave Search API. Privacy-respecting search with no tracking. Supports web search, news, images, and local business search.",
   "author": "modelcontextprotocol",
   "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search",
   "npm": "@modelcontextprotocol/server-brave-search",
@@ -10,8 +10,8 @@
   "tools": ["brave_web_search", "brave_local_search"],
   "prompts": [],
   "resources": [],
-  "tags": ["search", "web", "brave", "official"],
-  "clients": ["claude-desktop"],
+  "tags": ["search", "brave", "web", "privacy", "official"],
+  "clients": ["claude-desktop", "cline", "cursor"],
   "verified": true,
-  "submitted": "2026-03-22"
+  "submitted": "2026-03-23"
 }

@@ -1,0 +1,17 @@
+{
+  "id": "docker",
+  "name": "Docker MCP Server",
+  "description": "Manage Docker containers, images, volumes, and networks through natural language. Build images, run containers, inspect logs, and more.",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/docker",
+  "npm": "@modelcontextprotocol/server-docker",
+  "install": "npx -y @modelcontextprotocol/server-docker",
+  "protocol_version": "2024-11-05",
+  "tools": ["list_containers", "run_container", "stop_container", "remove_container", "list_images", "pull_image", "build_image", "get_logs", "inspect_container", "list_volumes", "list_networks"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["docker", "containers", "devops", "official"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hubspot",
+  "name": "HubSpot MCP Server",
+  "description": "Interact with HubSpot CRM: manage contacts, companies, deals, and tickets. Create tasks, log activities, and query your sales pipeline.",
+  "author": "community",
+  "repo": "https://github.com/buryhuang/mcp-hubspot",
+  "npm": "mcp-hubspot",
+  "install": "HUBSPOT_API_KEY=your_key npx -y mcp-hubspot",
+  "protocol_version": "2024-11-05",
+  "tools": ["get_contact", "create_contact", "update_contact", "search_contacts", "list_companies", "create_company", "list_deals", "create_deal", "update_deal", "get_pipeline"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["hubspot", "crm", "sales", "marketing"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

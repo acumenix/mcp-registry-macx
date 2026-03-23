@@ -1,0 +1,17 @@
+{
+  "id": "stripe",
+  "name": "Stripe MCP Server",
+  "description": "Interact with Stripe APIs to manage payments, customers, subscriptions, products, and invoices directly from your AI assistant.",
+  "author": "stripe",
+  "repo": "https://github.com/stripe/agent-toolkit/tree/main/modelcontextprotocol",
+  "npm": "@stripe/agent-toolkit",
+  "install": "STRIPE_SECRET_KEY=your_key npx -y @stripe/agent-toolkit",
+  "protocol_version": "2024-11-05",
+  "tools": ["create_payment_intent", "list_customers", "create_customer", "list_products", "create_product", "list_subscriptions", "create_subscription", "list_invoices", "retrieve_balance"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["stripe", "payments", "finance", "ecommerce", "official"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

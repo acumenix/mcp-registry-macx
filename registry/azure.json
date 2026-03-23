@@ -1,0 +1,17 @@
+{
+  "id": "azure",
+  "name": "Azure MCP Server",
+  "description": "Manage Azure cloud resources including VMs, storage accounts, databases, and resource groups through natural language commands.",
+  "author": "microsoft",
+  "repo": "https://github.com/Azure/azure-mcp",
+  "npm": "@azure/mcp",
+  "install": "az login && npx -y @azure/mcp",
+  "protocol_version": "2024-11-05",
+  "tools": ["list_resource_groups", "list_resources", "create_resource_group", "list_storage_accounts", "list_vms", "start_vm", "stop_vm", "list_databases", "query_cosmos_db"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["azure", "cloud", "microsoft", "official"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

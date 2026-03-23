@@ -1,0 +1,17 @@
+{
+  "id": "figma",
+  "name": "Figma MCP Server",
+  "description": "Access and inspect Figma designs, components, and assets. Retrieve design tokens, export assets, and navigate your design system from your AI assistant.",
+  "author": "community",
+  "repo": "https://github.com/GLips/Figma-Context-MCP",
+  "npm": "figma-mcp",
+  "install": "FIGMA_API_KEY=your_token npx -y figma-mcp",
+  "protocol_version": "2024-11-05",
+  "tools": ["get_file", "get_node", "get_components", "get_styles", "get_images", "search_components"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["figma", "design", "ui", "assets"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

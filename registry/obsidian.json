@@ -1,0 +1,16 @@
+{
+  "id": "obsidian",
+  "name": "Obsidian MCP Server",
+  "description": "Read, write, and search notes in your Obsidian vault. Create daily notes, search across your knowledge base, and manage your personal wiki.",
+  "author": "community",
+  "repo": "https://github.com/coddingtonbear/obsidian-local-rest-api",
+  "install": "Install the 'Local REST API' plugin in Obsidian, then configure your MCP client to connect to http://localhost:27123",
+  "protocol_version": "2024-11-05",
+  "tools": ["read_note", "write_note", "search_notes", "list_notes", "create_note", "delete_note", "get_active_note", "open_note"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["obsidian", "notes", "knowledge-base", "pkm"],
+  "clients": ["claude-desktop", "cline"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

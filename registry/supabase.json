@@ -1,0 +1,17 @@
+{
+  "id": "supabase",
+  "name": "Supabase MCP Server",
+  "description": "Full access to your Supabase project: query databases, manage tables, handle auth users, storage buckets, and Edge Functions.",
+  "author": "supabase",
+  "repo": "https://github.com/supabase-community/supabase-mcp",
+  "npm": "@supabase/mcp-server-supabase",
+  "install": "SUPABASE_URL=https://xxx.supabase.co SUPABASE_SERVICE_ROLE_KEY=your_key npx -y @supabase/mcp-server-supabase",
+  "protocol_version": "2024-11-05",
+  "tools": ["query", "list_tables", "describe_table", "insert_row", "update_row", "delete_row", "list_users", "list_buckets", "upload_file", "list_functions"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["supabase", "database", "postgres", "backend", "official"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

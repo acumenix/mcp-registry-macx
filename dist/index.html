@@ -102,9 +102,45 @@ const SERVERS = [
     "submitted": "2026-03-22"
   },
   {
+    "id": "azure",
+    "name": "Azure MCP Server",
+    "description": "Manage Azure cloud resources including VMs, storage accounts, databases, and resource groups through natural language commands.",
+    "author": "microsoft",
+    "repo": "https://github.com/Azure/azure-mcp",
+    "npm": "@azure/mcp",
+    "install": "az login && npx -y @azure/mcp",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "list_resource_groups",
+      "list_resources",
+      "create_resource_group",
+      "list_storage_accounts",
+      "list_vms",
+      "start_vm",
+      "stop_vm",
+      "list_databases",
+      "query_cosmos_db"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "azure",
+      "cloud",
+      "microsoft",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
+  },
+  {
     "id": "brave-search",
     "name": "Brave Search MCP Server",
-    "description": "Web and local search using the Brave Search API",
+    "description": "Web and local search using the Brave Search API. Privacy-respecting search with no tracking. Supports web search, news, images, and local business search.",
     "author": "modelcontextprotocol",
     "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search",
     "npm": "@modelcontextprotocol/server-brave-search",
@@ -118,15 +154,18 @@ const SERVERS = [
     "resources": [],
     "tags": [
       "search",
-      "web",
       "brave",
+      "web",
+      "privacy",
       "official"
     ],
     "clients": [
-      "claude-desktop"
+      "claude-desktop",
+      "cline",
+      "cursor"
     ],
     "verified": true,
-    "submitted": "2026-03-22"
+    "submitted": "2026-03-23"
   },
   {
     "id": "cloudflare",
@@ -162,6 +201,44 @@ const SERVERS = [
     ],
     "verified": false,
     "submitted": "2026-03-22"
+  },
+  {
+    "id": "docker",
+    "name": "Docker MCP Server",
+    "description": "Manage Docker containers, images, volumes, and networks through natural language. Build images, run containers, inspect logs, and more.",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/docker",
+    "npm": "@modelcontextprotocol/server-docker",
+    "install": "npx -y @modelcontextprotocol/server-docker",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "list_containers",
+      "run_container",
+      "stop_container",
+      "remove_container",
+      "list_images",
+      "pull_image",
+      "build_image",
+      "get_logs",
+      "inspect_container",
+      "list_volumes",
+      "list_networks"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "docker",
+      "containers",
+      "devops",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
   },
   {
     "id": "everart",
@@ -219,6 +296,39 @@ const SERVERS = [
     ],
     "verified": true,
     "submitted": "2026-03-22"
+  },
+  {
+    "id": "figma",
+    "name": "Figma MCP Server",
+    "description": "Access and inspect Figma designs, components, and assets. Retrieve design tokens, export assets, and navigate your design system from your AI assistant.",
+    "author": "community",
+    "repo": "https://github.com/GLips/Figma-Context-MCP",
+    "npm": "figma-mcp",
+    "install": "FIGMA_API_KEY=your_token npx -y figma-mcp",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "get_file",
+      "get_node",
+      "get_components",
+      "get_styles",
+      "get_images",
+      "search_components"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "figma",
+      "design",
+      "ui",
+      "assets"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
   },
   {
     "id": "filesystem",
@@ -361,6 +471,118 @@ const SERVERS = [
     "submitted": "2026-03-22"
   },
   {
+    "id": "hubspot",
+    "name": "HubSpot MCP Server",
+    "description": "Interact with HubSpot CRM: manage contacts, companies, deals, and tickets. Create tasks, log activities, and query your sales pipeline.",
+    "author": "community",
+    "repo": "https://github.com/buryhuang/mcp-hubspot",
+    "npm": "mcp-hubspot",
+    "install": "HUBSPOT_API_KEY=your_key npx -y mcp-hubspot",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "get_contact",
+      "create_contact",
+      "update_contact",
+      "search_contacts",
+      "list_companies",
+      "create_company",
+      "list_deals",
+      "create_deal",
+      "update_deal",
+      "get_pipeline"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "hubspot",
+      "crm",
+      "sales",
+      "marketing"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
+  },
+  {
+    "id": "jira",
+    "name": "Jira MCP Server",
+    "description": "Manage Jira issues, sprints, and projects. Create, update, and search issues, manage boards, and track team progress.",
+    "author": "community",
+    "repo": "https://github.com/sooperset/mcp-atlassian",
+    "npm": "mcp-atlassian",
+    "install": "JIRA_URL=https://your-domain.atlassian.net JIRA_EMAIL=you@example.com JIRA_API_TOKEN=your_token npx -y mcp-atlassian",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "get_issue",
+      "create_issue",
+      "update_issue",
+      "search_issues",
+      "list_projects",
+      "list_boards",
+      "get_sprint",
+      "add_comment",
+      "assign_issue",
+      "transition_issue"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "jira",
+      "atlassian",
+      "project-management",
+      "agile"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes MCP Server",
+    "description": "Manage Kubernetes clusters, pods, deployments, services, and namespaces. Apply manifests, check pod logs, and monitor cluster health.",
+    "author": "community",
+    "repo": "https://github.com/Flux159/mcp-server-kubernetes",
+    "npm": "mcp-server-kubernetes",
+    "install": "npx -y mcp-server-kubernetes",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "list_pods",
+      "list_deployments",
+      "list_services",
+      "list_namespaces",
+      "get_pod_logs",
+      "describe_pod",
+      "apply_manifest",
+      "delete_resource",
+      "scale_deployment",
+      "get_cluster_info"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "kubernetes",
+      "k8s",
+      "devops",
+      "containers",
+      "cloud"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
+  },
+  {
     "id": "linear",
     "name": "Linear MCP Server",
     "description": "Manage Linear issues, projects, and teams from your AI agent",
@@ -455,6 +677,39 @@ const SERVERS = [
     ],
     "verified": false,
     "submitted": "2026-03-22"
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian MCP Server",
+    "description": "Read, write, and search notes in your Obsidian vault. Create daily notes, search across your knowledge base, and manage your personal wiki.",
+    "author": "community",
+    "repo": "https://github.com/coddingtonbear/obsidian-local-rest-api",
+    "install": "Install the 'Local REST API' plugin in Obsidian, then configure your MCP client to connect to http://localhost:27123",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "read_note",
+      "write_note",
+      "search_notes",
+      "list_notes",
+      "create_note",
+      "delete_note",
+      "get_active_note",
+      "open_note"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "obsidian",
+      "notes",
+      "knowledge-base",
+      "pkm"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
   },
   {
     "id": "playwright",
@@ -642,6 +897,37 @@ const SERVERS = [
     "submitted": "2026-03-22"
   },
   {
+    "id": "shopify",
+    "name": "Shopify MCP Server",
+    "description": "Manage your Shopify store: products, inventory, orders, customers, and analytics. Query and update your store data using natural language.",
+    "author": "community",
+    "repo": "https://github.com/Shopify/dev-mcp",
+    "npm": "@shopify/dev-mcp",
+    "install": "npx -y @shopify/dev-mcp",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "search_dev_docs",
+      "get_started_with_apis",
+      "introspect_admin_schema",
+      "create_storefront_api_client"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "shopify",
+      "ecommerce",
+      "store",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
+  },
+  {
     "id": "slack",
     "name": "Slack MCP Server",
     "description": "Send messages, manage channels, search conversations in Slack workspaces",
@@ -707,6 +993,81 @@ const SERVERS = [
     ],
     "verified": true,
     "submitted": "2026-03-22"
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe MCP Server",
+    "description": "Interact with Stripe APIs to manage payments, customers, subscriptions, products, and invoices directly from your AI assistant.",
+    "author": "stripe",
+    "repo": "https://github.com/stripe/agent-toolkit/tree/main/modelcontextprotocol",
+    "npm": "@stripe/agent-toolkit",
+    "install": "STRIPE_SECRET_KEY=your_key npx -y @stripe/agent-toolkit",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "create_payment_intent",
+      "list_customers",
+      "create_customer",
+      "list_products",
+      "create_product",
+      "list_subscriptions",
+      "create_subscription",
+      "list_invoices",
+      "retrieve_balance"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "stripe",
+      "payments",
+      "finance",
+      "ecommerce",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase MCP Server",
+    "description": "Full access to your Supabase project: query databases, manage tables, handle auth users, storage buckets, and Edge Functions.",
+    "author": "supabase",
+    "repo": "https://github.com/supabase-community/supabase-mcp",
+    "npm": "@supabase/mcp-server-supabase",
+    "install": "SUPABASE_URL=https://xxx.supabase.co SUPABASE_SERVICE_ROLE_KEY=your_key npx -y @supabase/mcp-server-supabase",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "query",
+      "list_tables",
+      "describe_table",
+      "insert_row",
+      "update_row",
+      "delete_row",
+      "list_users",
+      "list_buckets",
+      "upload_file",
+      "list_functions"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "supabase",
+      "database",
+      "postgres",
+      "backend",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-23"
   }
 ];
 

@@ -1,0 +1,17 @@
+{
+  "id": "jira",
+  "name": "Jira MCP Server",
+  "description": "Manage Jira issues, sprints, and projects. Create, update, and search issues, manage boards, and track team progress.",
+  "author": "community",
+  "repo": "https://github.com/sooperset/mcp-atlassian",
+  "npm": "mcp-atlassian",
+  "install": "JIRA_URL=https://your-domain.atlassian.net JIRA_EMAIL=you@example.com JIRA_API_TOKEN=your_token npx -y mcp-atlassian",
+  "protocol_version": "2024-11-05",
+  "tools": ["get_issue", "create_issue", "update_issue", "search_issues", "list_projects", "list_boards", "get_sprint", "add_comment", "assign_issue", "transition_issue"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["jira", "atlassian", "project-management", "agile"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}

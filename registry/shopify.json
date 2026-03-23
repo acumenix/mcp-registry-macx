@@ -1,0 +1,17 @@
+{
+  "id": "shopify",
+  "name": "Shopify MCP Server",
+  "description": "Manage your Shopify store: products, inventory, orders, customers, and analytics. Query and update your store data using natural language.",
+  "author": "community",
+  "repo": "https://github.com/Shopify/dev-mcp",
+  "npm": "@shopify/dev-mcp",
+  "install": "npx -y @shopify/dev-mcp",
+  "protocol_version": "2024-11-05",
+  "tools": ["search_dev_docs", "get_started_with_apis", "introspect_admin_schema", "create_storefront_api_client"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["shopify", "ecommerce", "store", "official"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-23"
+}
