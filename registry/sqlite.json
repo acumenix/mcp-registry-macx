@@ -1,0 +1,17 @@
+{
+  "id": "sqlite",
+  "name": "SQLite MCP Server",
+  "description": "Query and modify SQLite databases directly from your AI agent",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
+  "npm": "@modelcontextprotocol/server-sqlite",
+  "install": "npx -y @modelcontextprotocol/server-sqlite /path/to/db.sqlite",
+  "protocol_version": "2024-11-05",
+  "tools": ["read_query", "write_query", "create_table", "list_tables", "describe_table"],
+  "prompts": ["mcp-sqlite-schema-discovery"],
+  "resources": ["memo://insights"],
+  "tags": ["database", "sqlite", "sql", "official"],
+  "clients": ["claude-desktop", "cline"],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

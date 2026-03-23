@@ -1,0 +1,26 @@
+{
+  "id": "everart",
+  "name": "EverArt MCP Server",
+  "description": "AI image generation via EverArt API with multiple model support",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/everart",
+  "npm": "@modelcontextprotocol/server-everart",
+  "install": "EVERART_API_KEY=your_key npx -y @modelcontextprotocol/server-everart",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "generate_image"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "image-generation",
+    "ai",
+    "art",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

@@ -1,0 +1,636 @@
+[
+  {
+    "id": "aws-kb-retrieval",
+    "name": "AWS Knowledge Base Retrieval MCP Server",
+    "description": "Retrieve information from AWS Knowledge Base using Bedrock Agent Runtime",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/aws-kb-retrieval-server",
+    "npm": "@modelcontextprotocol/server-aws-kb-retrieval",
+    "install": "npx -y @modelcontextprotocol/server-aws-kb-retrieval",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "retrieve_from_aws_knowledge_base"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "aws",
+      "knowledge-base",
+      "bedrock",
+      "rag",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "brave-search",
+    "name": "Brave Search MCP Server",
+    "description": "Web and local search using the Brave Search API",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search",
+    "npm": "@modelcontextprotocol/server-brave-search",
+    "install": "BRAVE_API_KEY=your_key npx -y @modelcontextprotocol/server-brave-search",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "brave_web_search",
+      "brave_local_search"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "search",
+      "web",
+      "brave",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare MCP Server",
+    "description": "Manage Cloudflare Workers, KV, D1, R2 and other Cloudflare services",
+    "author": "cloudflare",
+    "repo": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "npm": "@cloudflare/mcp-server-cloudflare",
+    "install": "npx -y @cloudflare/mcp-server-cloudflare",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "worker_list",
+      "worker_get",
+      "worker_put",
+      "kv_get",
+      "kv_put",
+      "kv_list",
+      "d1_query",
+      "r2_list"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "cloudflare",
+      "workers",
+      "edge",
+      "deployment",
+      "cloud"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline"
+    ],
+    "verified": false,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "everart",
+    "name": "EverArt MCP Server",
+    "description": "AI image generation via EverArt API with multiple model support",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/everart",
+    "npm": "@modelcontextprotocol/server-everart",
+    "install": "EVERART_API_KEY=your_key npx -y @modelcontextprotocol/server-everart",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "generate_image"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "image-generation",
+      "ai",
+      "art",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "fetch",
+    "name": "Fetch MCP Server",
+    "description": "Fetch web content and convert HTML to markdown for agent consumption",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+    "npm": "@modelcontextprotocol/server-fetch",
+    "install": "npx -y @modelcontextprotocol/server-fetch",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "fetch"
+    ],
+    "prompts": [
+      "fetch"
+    ],
+    "resources": [],
+    "tags": [
+      "web",
+      "fetch",
+      "html",
+      "markdown",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "filesystem",
+    "name": "Filesystem MCP Server",
+    "description": "Read and write files on the local filesystem from any MCP-compatible agent",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "npm": "@modelcontextprotocol/server-filesystem",
+    "install": "npx -y @modelcontextprotocol/server-filesystem /path/to/dir",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "read_file",
+      "write_file",
+      "list_directory",
+      "create_directory",
+      "move_file",
+      "search_files",
+      "get_file_info"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "filesystem",
+      "files",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "github",
+    "name": "GitHub MCP Server",
+    "description": "Full GitHub API access: repos, issues, PRs, code search, and more",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/github",
+    "npm": "@modelcontextprotocol/server-github",
+    "install": "GITHUB_PERSONAL_ACCESS_TOKEN=your_token npx -y @modelcontextprotocol/server-github",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "create_or_update_file",
+      "search_repositories",
+      "create_repository",
+      "get_file_contents",
+      "push_files",
+      "create_issue",
+      "create_pull_request",
+      "fork_repository",
+      "create_branch",
+      "list_commits",
+      "list_issues",
+      "update_issue",
+      "add_issue_comment",
+      "search_code",
+      "search_issues",
+      "get_issue",
+      "list_pull_requests"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "github",
+      "git",
+      "code",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive MCP Server",
+    "description": "Search, read, and manage Google Drive files and documents",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive",
+    "npm": "@modelcontextprotocol/server-gdrive",
+    "install": "npx -y @modelcontextprotocol/server-gdrive",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "search",
+      "read_file"
+    ],
+    "prompts": [],
+    "resources": [
+      "gdrive:///"
+    ],
+    "tags": [
+      "google",
+      "drive",
+      "documents",
+      "storage",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "google-maps",
+    "name": "Google Maps MCP Server",
+    "description": "Location search, directions, place details, geocoding via Google Maps API",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps",
+    "npm": "@modelcontextprotocol/server-google-maps",
+    "install": "GOOGLE_MAPS_API_KEY=your_key npx -y @modelcontextprotocol/server-google-maps",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "maps_geocode",
+      "maps_reverse_geocode",
+      "maps_search_places",
+      "maps_place_details",
+      "maps_distance_matrix",
+      "maps_elevation",
+      "maps_directions"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "google",
+      "maps",
+      "location",
+      "geocoding",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "linear",
+    "name": "Linear MCP Server",
+    "description": "Manage Linear issues, projects, and teams from your AI agent",
+    "author": "linear",
+    "repo": "https://github.com/linear/linear-mcp",
+    "npm": "@linear/linear-mcp",
+    "install": "LINEAR_API_KEY=your_key npx -y @linear/linear-mcp",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "create_issue",
+      "update_issue",
+      "search_issues",
+      "list_projects",
+      "list_teams"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "linear",
+      "project-management",
+      "issues",
+      "productivity"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": false,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "memory",
+    "name": "Memory MCP Server",
+    "description": "Persistent knowledge graph memory for AI agents \u2014 store entities, relations, and observations across sessions",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+    "npm": "@modelcontextprotocol/server-memory",
+    "install": "npx -y @modelcontextprotocol/server-memory",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "create_entities",
+      "create_relations",
+      "add_observations",
+      "delete_entities",
+      "delete_observations",
+      "delete_relations",
+      "read_graph",
+      "search_nodes",
+      "open_nodes"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "memory",
+      "knowledge-graph",
+      "persistence",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "notion",
+    "name": "Notion MCP Server",
+    "description": "Read and write Notion pages, databases, and blocks",
+    "author": "makenotion",
+    "repo": "https://github.com/makenotion/notion-mcp-server",
+    "npm": "@makenotion/notion-mcp-server",
+    "install": "OPENAPI_MCP_HEADERS='{\"Authorization\": \"Bearer your_token\", \"Notion-Version\": \"2022-06-28\"}' npx -y @makenotion/notion-mcp-server",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "notion_search",
+      "notion_retrieve_page",
+      "notion_create_page",
+      "notion_update_page"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "notion",
+      "notes",
+      "documents",
+      "databases",
+      "productivity"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": false,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "playwright",
+    "name": "Playwright MCP Server",
+    "description": "Browser automation with Playwright \u2014 navigate, interact, and extract from any website",
+    "author": "microsoft",
+    "repo": "https://github.com/microsoft/playwright-mcp",
+    "npm": "@playwright/mcp",
+    "install": "npx -y @playwright/mcp",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "browser_navigate",
+      "browser_click",
+      "browser_type",
+      "browser_screenshot",
+      "browser_get_text",
+      "browser_evaluate"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "browser",
+      "automation",
+      "playwright",
+      "microsoft",
+      "scraping"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline",
+      "cursor"
+    ],
+    "verified": false,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "postgres",
+    "name": "PostgreSQL MCP Server",
+    "description": "Read-only access to PostgreSQL databases with schema inspection",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
+    "npm": "@modelcontextprotocol/server-postgres",
+    "install": "npx -y @modelcontextprotocol/server-postgres postgresql://localhost/mydb",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "query"
+    ],
+    "prompts": [],
+    "resources": [
+      "postgres://hostname/database/schema/table"
+    ],
+    "tags": [
+      "database",
+      "postgresql",
+      "sql",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "puppeteer",
+    "name": "Puppeteer MCP Server",
+    "description": "Browser automation using Puppeteer \u2014 navigate, screenshot, click, and extract web content",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer",
+    "npm": "@modelcontextprotocol/server-puppeteer",
+    "install": "npx -y @modelcontextprotocol/server-puppeteer",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "puppeteer_navigate",
+      "puppeteer_screenshot",
+      "puppeteer_click",
+      "puppeteer_fill",
+      "puppeteer_select",
+      "puppeteer_hover",
+      "puppeteer_evaluate"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "browser",
+      "automation",
+      "puppeteer",
+      "scraping",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "redis",
+    "name": "Redis MCP Server",
+    "description": "Read, write, and query Redis data stores from your AI agent",
+    "author": "redis",
+    "repo": "https://github.com/redis/mcp-redis",
+    "npm": "@redis/mcp-redis",
+    "install": "REDIS_URL=redis://localhost:6379 npx -y @redis/mcp-redis",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "get",
+      "set",
+      "del",
+      "keys",
+      "hget",
+      "hset",
+      "lpush",
+      "lrange"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "redis",
+      "database",
+      "cache",
+      "key-value"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": false,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry MCP Server",
+    "description": "Query and analyze Sentry issues, events, and performance data",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/sentry",
+    "npm": "@modelcontextprotocol/server-sentry",
+    "install": "SENTRY_AUTH_TOKEN=your_token npx -y @modelcontextprotocol/server-sentry",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "get_sentry_issue",
+      "create_sentry_issue"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "sentry",
+      "monitoring",
+      "errors",
+      "debugging",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "sequential-thinking",
+    "name": "Sequential Thinking MCP Server",
+    "description": "Dynamic, reflective problem-solving through structured sequential thought chains",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+    "npm": "@modelcontextprotocol/server-sequential-thinking",
+    "install": "npx -y @modelcontextprotocol/server-sequential-thinking",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "sequentialthinking"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "reasoning",
+      "thinking",
+      "planning",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "slack",
+    "name": "Slack MCP Server",
+    "description": "Send messages, manage channels, search conversations in Slack workspaces",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+    "npm": "@modelcontextprotocol/server-slack",
+    "install": "SLACK_BOT_TOKEN=xoxb-... npx -y @modelcontextprotocol/server-slack",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "slack_list_channels",
+      "slack_post_message",
+      "slack_reply_to_thread",
+      "slack_add_reaction",
+      "slack_get_channel_history",
+      "slack_get_thread_replies",
+      "slack_search_messages"
+    ],
+    "prompts": [],
+    "resources": [],
+    "tags": [
+      "slack",
+      "messaging",
+      "communication",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite MCP Server",
+    "description": "Query and modify SQLite databases directly from your AI agent",
+    "author": "modelcontextprotocol",
+    "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
+    "npm": "@modelcontextprotocol/server-sqlite",
+    "install": "npx -y @modelcontextprotocol/server-sqlite /path/to/db.sqlite",
+    "protocol_version": "2024-11-05",
+    "tools": [
+      "read_query",
+      "write_query",
+      "create_table",
+      "list_tables",
+      "describe_table"
+    ],
+    "prompts": [
+      "mcp-sqlite-schema-discovery"
+    ],
+    "resources": [
+      "memo://insights"
+    ],
+    "tags": [
+      "database",
+      "sqlite",
+      "sql",
+      "official"
+    ],
+    "clients": [
+      "claude-desktop",
+      "cline"
+    ],
+    "verified": true,
+    "submitted": "2026-03-22"
+  }
+]

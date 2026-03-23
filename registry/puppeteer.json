@@ -1,0 +1,34 @@
+{
+  "id": "puppeteer",
+  "name": "Puppeteer MCP Server",
+  "description": "Browser automation using Puppeteer \u2014 navigate, screenshot, click, and extract web content",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer",
+  "npm": "@modelcontextprotocol/server-puppeteer",
+  "install": "npx -y @modelcontextprotocol/server-puppeteer",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "puppeteer_navigate",
+    "puppeteer_screenshot",
+    "puppeteer_click",
+    "puppeteer_fill",
+    "puppeteer_select",
+    "puppeteer_hover",
+    "puppeteer_evaluate"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "browser",
+    "automation",
+    "puppeteer",
+    "scraping",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop",
+    "cline"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

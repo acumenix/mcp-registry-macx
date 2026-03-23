@@ -1,0 +1,27 @@
+{
+  "id": "sequential-thinking",
+  "name": "Sequential Thinking MCP Server",
+  "description": "Dynamic, reflective problem-solving through structured sequential thought chains",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+  "npm": "@modelcontextprotocol/server-sequential-thinking",
+  "install": "npx -y @modelcontextprotocol/server-sequential-thinking",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "sequentialthinking"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "reasoning",
+    "thinking",
+    "planning",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop",
+    "cline"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "github",
+  "name": "GitHub MCP Server",
+  "description": "Full GitHub API access: repos, issues, PRs, code search, and more",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/github",
+  "npm": "@modelcontextprotocol/server-github",
+  "install": "GITHUB_PERSONAL_ACCESS_TOKEN=your_token npx -y @modelcontextprotocol/server-github",
+  "protocol_version": "2024-11-05",
+  "tools": ["create_or_update_file", "search_repositories", "create_repository", "get_file_contents", "push_files", "create_issue", "create_pull_request", "fork_repository", "create_branch", "list_commits", "list_issues", "update_issue", "add_issue_comment", "search_code", "search_issues", "get_issue", "list_pull_requests"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["github", "git", "code", "official"],
+  "clients": ["claude-desktop", "cline", "cursor"],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

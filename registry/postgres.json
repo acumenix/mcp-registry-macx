@@ -1,0 +1,17 @@
+{
+  "id": "postgres",
+  "name": "PostgreSQL MCP Server",
+  "description": "Read-only access to PostgreSQL databases with schema inspection",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
+  "npm": "@modelcontextprotocol/server-postgres",
+  "install": "npx -y @modelcontextprotocol/server-postgres postgresql://localhost/mydb",
+  "protocol_version": "2024-11-05",
+  "tools": ["query"],
+  "prompts": [],
+  "resources": ["postgres://hostname/database/schema/table"],
+  "tags": ["database", "postgresql", "sql", "official"],
+  "clients": ["claude-desktop"],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

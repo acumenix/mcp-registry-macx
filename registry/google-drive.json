@@ -1,0 +1,30 @@
+{
+  "id": "google-drive",
+  "name": "Google Drive MCP Server",
+  "description": "Search, read, and manage Google Drive files and documents",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive",
+  "npm": "@modelcontextprotocol/server-gdrive",
+  "install": "npx -y @modelcontextprotocol/server-gdrive",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "search",
+    "read_file"
+  ],
+  "prompts": [],
+  "resources": [
+    "gdrive:///"
+  ],
+  "tags": [
+    "google",
+    "drive",
+    "documents",
+    "storage",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

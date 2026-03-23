@@ -1,0 +1,29 @@
+{
+  "id": "sentry",
+  "name": "Sentry MCP Server",
+  "description": "Query and analyze Sentry issues, events, and performance data",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/sentry",
+  "npm": "@modelcontextprotocol/server-sentry",
+  "install": "SENTRY_AUTH_TOKEN=your_token npx -y @modelcontextprotocol/server-sentry",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "get_sentry_issue",
+    "create_sentry_issue"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "sentry",
+    "monitoring",
+    "errors",
+    "debugging",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop",
+    "cline"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

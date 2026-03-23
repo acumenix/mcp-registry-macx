@@ -1,0 +1,32 @@
+{
+  "id": "linear",
+  "name": "Linear MCP Server",
+  "description": "Manage Linear issues, projects, and teams from your AI agent",
+  "author": "linear",
+  "repo": "https://github.com/linear/linear-mcp",
+  "npm": "@linear/linear-mcp",
+  "install": "LINEAR_API_KEY=your_key npx -y @linear/linear-mcp",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "create_issue",
+    "update_issue",
+    "search_issues",
+    "list_projects",
+    "list_teams"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "linear",
+    "project-management",
+    "issues",
+    "productivity"
+  ],
+  "clients": [
+    "claude-desktop",
+    "cline",
+    "cursor"
+  ],
+  "verified": false,
+  "submitted": "2026-03-22"
+}

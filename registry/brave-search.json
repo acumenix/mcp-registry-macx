@@ -1,0 +1,17 @@
+{
+  "id": "brave-search",
+  "name": "Brave Search MCP Server",
+  "description": "Web and local search using the Brave Search API",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search",
+  "npm": "@modelcontextprotocol/server-brave-search",
+  "install": "BRAVE_API_KEY=your_key npx -y @modelcontextprotocol/server-brave-search",
+  "protocol_version": "2024-11-05",
+  "tools": ["brave_web_search", "brave_local_search"],
+  "prompts": [],
+  "resources": [],
+  "tags": ["search", "web", "brave", "official"],
+  "clients": ["claude-desktop"],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

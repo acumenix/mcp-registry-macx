@@ -1,0 +1,33 @@
+{
+  "id": "redis",
+  "name": "Redis MCP Server",
+  "description": "Read, write, and query Redis data stores from your AI agent",
+  "author": "redis",
+  "repo": "https://github.com/redis/mcp-redis",
+  "npm": "@redis/mcp-redis",
+  "install": "REDIS_URL=redis://localhost:6379 npx -y @redis/mcp-redis",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "get",
+    "set",
+    "del",
+    "keys",
+    "hget",
+    "hset",
+    "lpush",
+    "lrange"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "redis",
+    "database",
+    "cache",
+    "key-value"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": false,
+  "submitted": "2026-03-22"
+}

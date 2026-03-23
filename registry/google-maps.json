@@ -1,0 +1,33 @@
+{
+  "id": "google-maps",
+  "name": "Google Maps MCP Server",
+  "description": "Location search, directions, place details, geocoding via Google Maps API",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps",
+  "npm": "@modelcontextprotocol/server-google-maps",
+  "install": "GOOGLE_MAPS_API_KEY=your_key npx -y @modelcontextprotocol/server-google-maps",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "maps_geocode",
+    "maps_reverse_geocode",
+    "maps_search_places",
+    "maps_place_details",
+    "maps_distance_matrix",
+    "maps_elevation",
+    "maps_directions"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "google",
+    "maps",
+    "location",
+    "geocoding",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

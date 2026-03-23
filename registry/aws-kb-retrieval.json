@@ -1,0 +1,27 @@
+{
+  "id": "aws-kb-retrieval",
+  "name": "AWS Knowledge Base Retrieval MCP Server",
+  "description": "Retrieve information from AWS Knowledge Base using Bedrock Agent Runtime",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/aws-kb-retrieval-server",
+  "npm": "@modelcontextprotocol/server-aws-kb-retrieval",
+  "install": "npx -y @modelcontextprotocol/server-aws-kb-retrieval",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "retrieve_from_aws_knowledge_base"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "aws",
+    "knowledge-base",
+    "bedrock",
+    "rag",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "slack",
+  "name": "Slack MCP Server",
+  "description": "Send messages, manage channels, search conversations in Slack workspaces",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+  "npm": "@modelcontextprotocol/server-slack",
+  "install": "SLACK_BOT_TOKEN=xoxb-... npx -y @modelcontextprotocol/server-slack",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "slack_list_channels",
+    "slack_post_message",
+    "slack_reply_to_thread",
+    "slack_add_reaction",
+    "slack_get_channel_history",
+    "slack_get_thread_replies",
+    "slack_search_messages"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "slack",
+    "messaging",
+    "communication",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

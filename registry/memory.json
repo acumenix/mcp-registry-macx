@@ -1,0 +1,34 @@
+{
+  "id": "memory",
+  "name": "Memory MCP Server",
+  "description": "Persistent knowledge graph memory for AI agents \u2014 store entities, relations, and observations across sessions",
+  "author": "modelcontextprotocol",
+  "repo": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+  "npm": "@modelcontextprotocol/server-memory",
+  "install": "npx -y @modelcontextprotocol/server-memory",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "create_entities",
+    "create_relations",
+    "add_observations",
+    "delete_entities",
+    "delete_observations",
+    "delete_relations",
+    "read_graph",
+    "search_nodes",
+    "open_nodes"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "memory",
+    "knowledge-graph",
+    "persistence",
+    "official"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": true,
+  "submitted": "2026-03-22"
+}

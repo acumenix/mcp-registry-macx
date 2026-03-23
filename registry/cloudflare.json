@@ -1,0 +1,35 @@
+{
+  "id": "cloudflare",
+  "name": "Cloudflare MCP Server",
+  "description": "Manage Cloudflare Workers, KV, D1, R2 and other Cloudflare services",
+  "author": "cloudflare",
+  "repo": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "npm": "@cloudflare/mcp-server-cloudflare",
+  "install": "npx -y @cloudflare/mcp-server-cloudflare",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "worker_list",
+    "worker_get",
+    "worker_put",
+    "kv_get",
+    "kv_put",
+    "kv_list",
+    "d1_query",
+    "r2_list"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "cloudflare",
+    "workers",
+    "edge",
+    "deployment",
+    "cloud"
+  ],
+  "clients": [
+    "claude-desktop",
+    "cline"
+  ],
+  "verified": false,
+  "submitted": "2026-03-22"
+}

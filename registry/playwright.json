@@ -1,0 +1,34 @@
+{
+  "id": "playwright",
+  "name": "Playwright MCP Server",
+  "description": "Browser automation with Playwright \u2014 navigate, interact, and extract from any website",
+  "author": "microsoft",
+  "repo": "https://github.com/microsoft/playwright-mcp",
+  "npm": "@playwright/mcp",
+  "install": "npx -y @playwright/mcp",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "browser_navigate",
+    "browser_click",
+    "browser_type",
+    "browser_screenshot",
+    "browser_get_text",
+    "browser_evaluate"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "browser",
+    "automation",
+    "playwright",
+    "microsoft",
+    "scraping"
+  ],
+  "clients": [
+    "claude-desktop",
+    "cline",
+    "cursor"
+  ],
+  "verified": false,
+  "submitted": "2026-03-22"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "notion",
+  "name": "Notion MCP Server",
+  "description": "Read and write Notion pages, databases, and blocks",
+  "author": "makenotion",
+  "repo": "https://github.com/makenotion/notion-mcp-server",
+  "npm": "@makenotion/notion-mcp-server",
+  "install": "OPENAPI_MCP_HEADERS='{\"Authorization\": \"Bearer your_token\", \"Notion-Version\": \"2022-06-28\"}' npx -y @makenotion/notion-mcp-server",
+  "protocol_version": "2024-11-05",
+  "tools": [
+    "notion_search",
+    "notion_retrieve_page",
+    "notion_create_page",
+    "notion_update_page"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "notion",
+    "notes",
+    "documents",
+    "databases",
+    "productivity"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": false,
+  "submitted": "2026-03-22"
+}

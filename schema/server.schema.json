@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MCP Server Registry Entry",
+  "type": "object",
+  "required": ["id", "name", "description", "repo", "protocol_version", "tags"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string", "maxLength": 100 },
+    "description": { "type": "string", "maxLength": 500 },
+    "author": { "type": "string" },
+    "repo": { "type": "string", "format": "uri" },
+    "npm": { "type": "string" },
+    "pypi": { "type": "string" },
+    "install": { "type": "string" },
+    "protocol_version": { "type": "string" },
+    "tools": { "type": "array", "items": { "type": "string" } },
+    "prompts": { "type": "array", "items": { "type": "string" } },
+    "resources": { "type": "array", "items": { "type": "string" } },
+    "tags": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "clients": { "type": "array", "items": { "type": "string" } },
+    "verified": { "type": "boolean" },
+    "submitted": { "type": "string", "format": "date" }
+  }
+}
