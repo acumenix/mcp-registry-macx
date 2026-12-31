@@ -1,0 +1,38 @@
+{
+  "id": "altworthy",
+  "name": "Altworthy MCP Server",
+  "description": "Find alternatives to Big Tech apps and compare up to four products by ownership, price and license with dated sources.",
+  "author": "robertkeus",
+  "repo": "https://github.com/robertkeus/altworthy-mcp",
+  "install": "npx -y mcp-remote@0.21.1 https://altworthy.com/mcp --transport http-only",
+  "protocol_version": "2025-06-18",
+  "tools": [
+    "find_alternatives",
+    "search_products",
+    "get_product",
+    "compare_products",
+    "get_owner",
+    "list_options",
+    "list_products",
+    "list_companies",
+    "get_company",
+    "submit_product",
+    "get_submission",
+    "list_work",
+    "propose_change"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "search",
+    "software",
+    "alternatives",
+    "research",
+    "remote"
+  ],
+  "clients": [
+    "claude-desktop"
+  ],
+  "verified": false,
+  "submitted": "2026-12-31"
+}
